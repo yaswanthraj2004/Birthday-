@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Send Wishes | Amutha Nivetha</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Space+Grotesk:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="tulips"></div>
+    <div class="page">
+      <header class="nav">
+        <div class="logo">
+          <span class="logo-mark">A</span>
+          <span>Amutha Nivetha</span>
+        </div>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+          <a class="active" href="wishes.html">Wishes</a>
+        </nav>
+      </header>
+
+      <main class="page-hero">
+        <div>
+          <p class="eyebrow">Send Love</p>
+          <h1>Write a Birthday Wish</h1>
+          <p class="lead">
+            Fill the page with kind words, hopeful notes, and blessings for
+            March 18.
+          </p>
+        </div>
+        <div class="mini-card">
+          <h3>Quote of the Day</h3>
+          <p>Let every birthday wish bloom into a year of joy.</p>
+        </div>
+      </main>
+
+      <section class="section">
+        <div class="wish-grid">
+          <article class="wish-card">
+            <h3>From Family</h3>
+            <p>
+              May your year be filled with peace, health, and endless laughter.
+            </p>
+          </article>
+          <article class="wish-card">
+            <h3>From Friends</h3>
+            <p>
+              You brighten every room. Wishing you magic on March 18 and
+              beyond.
+            </p>
+          </article>
+          <article class="wish-card">
+            <h3>From Everyone</h3>
+            <p>
+              Keep shining, keep dreaming, keep being you. Happy birthday!
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split soft">
+        <div>
+          <h2>Leave a Note</h2>
+          <p>
+            This form is for display only. If you want it to send messages,
+            we can wire it to email or a simple database.
+          </p>
+        </div>
+        <form
+          class="wish-form"
+          data-endpoint="https://script.google.com/macros/s/AKfycbywXuMyJor5FbyXuu-pyMg1F33m1lK3kypmUdYJqdQ_JlnysCFWrjSqf5fg2o3ZgIG2/exec"
+        >
+          <label>
+            Your Name
+            <input name="name" type="text" placeholder="Your name" />
+          </label>
+          <label>
+            Your Wish
+            <textarea
+              name="wish"
+              rows="4"
+              placeholder="Write your birthday wish"
+            ></textarea>
+          </label>
+          <button type="submit" class="btn primary">Add Wish</button>
+        </form>
+      </section>
+
+      <footer class="footer">
+        <p>Created with love for Amutha Nivetha • March 18</p>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
